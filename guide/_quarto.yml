@@ -1,0 +1,37 @@
+project:
+  type: book
+
+book:
+  title: "The Accidental Author"
+  subtitle: "An Implementation Guide"
+  author: "Christian Martinez"
+  chapters:
+    - index.qmd
+    - chapters/overview.qmd
+    - chapters/framework.qmd
+    - chapters/implementation.qmd
+    - chapters/integration.qmd
+    - chapters/beyond-classroom.qmd
+    - chapters/conclusion.qmd
+  appendices:
+    - chapters/tech-suggestions.qmd
+    - chapters/assignment-book.qmd
+    - chapters/student-portfolios.qmd
+
+# cover-image: images/cover-image.png
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+  pdf:
+    documentclass: scrreprt
+    fig-width: 6.5
+    fig-height: 3.5
+    out-width: "100%"
+    #header-includes: |
+     # \publishers{\vspace{1em}\includegraphics[width=4in]{images/cover-image.png}}
+
+editor: visual
+    

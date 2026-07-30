@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>1&nbsp; Framework – The Accidental Author</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/implementation.html" rel="next">
+<link href="../overview.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-5ccb035bea26c1e21f80f44cf7c27909.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/framework.html"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Framework</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">The Accidental Author</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Introduction</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">The Accidental Author at a Glance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/framework.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Framework</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/implementation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Implementation</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/integration.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">From Coursework to Portfolio</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/beyond-classroom.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Beyond the Classroom</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/conclusion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Conclusion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/tech-suggestions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Technology Suggestions</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/assignment-book.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Sample Portfolio Assignment (Graduate Psychology Course)</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/student-portfolios.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Student Portfolio Showcase</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#what-is-the-accidental-author" id="toc-what-is-the-accidental-author" class="nav-link active" data-scroll-target="#what-is-the-accidental-author"><span class="header-section-number">1.1</span> What is <em>The Accidental Author</em>?</a>
+  <ul class="collapse">
+  <li><a href="#principle-1-student-work-should-outlive-the-semester." id="toc-principle-1-student-work-should-outlive-the-semester." class="nav-link" data-scroll-target="#principle-1-student-work-should-outlive-the-semester."><span class="header-section-number">1.1.1</span> Principle 1: Student work should outlive the semester.</a></li>
+  <li><a href="#principle-2-revision-is-more-valuable-than-replacement." id="toc-principle-2-revision-is-more-valuable-than-replacement." class="nav-link" data-scroll-target="#principle-2-revision-is-more-valuable-than-replacement."><span class="header-section-number">1.1.2</span> Principle 2: Revision is more valuable than replacement.</a></li>
+  <li><a href="#principle-3-assignments-should-accumulate." id="toc-principle-3-assignments-should-accumulate." class="nav-link" data-scroll-target="#principle-3-assignments-should-accumulate."><span class="header-section-number">1.1.3</span> Principle 3: Assignments should accumulate.</a></li>
+  <li><a href="#principle-4-students-already-are-authors." id="toc-principle-4-students-already-are-authors." class="nav-link" data-scroll-target="#principle-4-students-already-are-authors."><span class="header-section-number">1.1.4</span> Principle 4: Students already are authors.</a></li>
+  <li><a href="#principle-5-portfolios-are-evidence-not-the-objective." id="toc-principle-5-portfolios-are-evidence-not-the-objective." class="nav-link" data-scroll-target="#principle-5-portfolios-are-evidence-not-the-objective."><span class="header-section-number">1.1.5</span> Principle 5: Portfolios are evidence, not the objective.</a></li>
+  </ul></li>
+  <li><a href="#what-the-accidental-author-is-not" id="toc-what-the-accidental-author-is-not" class="nav-link" data-scroll-target="#what-the-accidental-author-is-not"><span class="header-section-number">1.2</span> What <em>The Accidental Author</em> Is NOT</a></li>
+  <li><a href="#putting-it-into-practice" id="toc-putting-it-into-practice" class="nav-link" data-scroll-target="#putting-it-into-practice"><span class="header-section-number">1.3</span> Putting It Into Practice</a>
+  <ul class="collapse">
+  <li><a href="#reflection" id="toc-reflection" class="nav-link" data-scroll-target="#reflection"><span class="header-section-number">1.3.1</span> Reflection</a></li>
+  <li><a href="#framework-checklist" id="toc-framework-checklist" class="nav-link" data-scroll-target="#framework-checklist"><span class="header-section-number">1.3.2</span> Framework Checklist</a></li>
+  <li><a href="#key-takeaways" id="toc-key-takeaways" class="nav-link" data-scroll-target="#key-takeaways"><span class="header-section-number">1.3.3</span> Key Takeaways</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Framework</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="what-is-the-accidental-author" class="level2" data-number="1.1">
+<h2 data-number="1.1" class="anchored" data-anchor-id="what-is-the-accidental-author"><span class="header-section-number">1.1</span> What is <em>The Accidental Author</em>?</h2>
+<p><em>The Accidental Author</em> is a teaching framework designed to help student work extend beyond the boundaries of a single course. Rather than viewing assignments as isolated products that end with a grade, the framework treats them as building blocks for a lasting body of work that students can refine, preserve, and share.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>The Framework Makes Three Things Possible:
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>Others can see what students have learned.</li>
+<li>Others can see how students have learned.</li>
+<li>Students leave with a lasting reference they can build upon beyond the classroom.</li>
+</ol>
+</div>
+</div>
+<p><em>The Accidental Author</em> does not ask instructors to create more work. It asks them to create more value from the work students are already doing.</p>
+<p>The framework is built upon <strong>five</strong> core principles.</p>
+<ol type="1">
+<li>Student work should outlive the semester.</li>
+<li>Revision is more valuable than replacement.</li>
+<li>Assignments should accumulate.</li>
+<li>Students already are authors.</li>
+<li>Portfolios are evidence, not the objective.</li>
+</ol>
+<section id="principle-1-student-work-should-outlive-the-semester." class="level3" data-number="1.1.1">
+<h3 data-number="1.1.1" class="anchored" data-anchor-id="principle-1-student-work-should-outlive-the-semester."><span class="header-section-number">1.1.1</span> Principle 1: Student work should outlive the semester.</h3>
+<p><strong>A grade marks the end of an assignment, not the end of its value.</strong></p>
+<p>In the traditional classroom, student work typically is “one-and-done”, meaning that once the assignment has been graded, it is no longer valuable.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>The value of the assignment has not disappeared once the grade has been assigned!
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>In fact, that is only the beginning of its value.</p>
+</div>
+</div>
+<p>The grade is just a value provided by the one-and-only audience member the assignment currently has: the instructor. However, a class is meant to prepare you for your next class, your next job, or your next opportunity. If the skills are meant to outlive the classroom, why wouldn’t the work also live outside of the classroom?</p>
+<p>The assignments are already done, which is the hardest part. The transition from inside to outside the classroom is the easy part. With some slight TLC, students can shape their work into something presentable to outside audiences, where they can “show” what they’ve done instead of just “tell.”</p>
+</section>
+<section id="principle-2-revision-is-more-valuable-than-replacement." class="level3" data-number="1.1.2">
+<h3 data-number="1.1.2" class="anchored" data-anchor-id="principle-2-revision-is-more-valuable-than-replacement."><span class="header-section-number">1.1.2</span> Principle 2: Revision is more valuable than replacement.</h3>
+<p><strong>Feedback should mark the beginning of revision, not the end of an assignment.</strong></p>
+<p>When a student does receive a grade, they also presumably receive feedback from the grader, typically what was done well and what can be improved upon. This is invaluable, considering you have a subject matter expert helping guide not only your learning, but your work as well.</p>
+<p>It is important to work this feedback into the classroom.</p>
+<p>With <em>The Accidental Author</em>, students are provided with an opportunity before the semester ends to incorporate that feedback into their work, before it is turned into the portfolio piece.</p>
+<p>This may be the most important part of the entire framework.</p>
+<p>With a typical “one-and-done” assignment, there is only one touchpoint. By turning assignments into a portfolio, you’ve now at least <em>doubled</em> the number of touchpoints for <em>each</em> assignment.</p>
+<p>Students are provided with an opportunity to revisit the week one assignment, providing recall to what was originally learned. They are provided with an opportunity to incorporate the feedback from their week four assignment.</p>
+<p>And why wouldn’t they?</p>
+<p>Now that the purpose is to live outside the classroom, students are inclined to provide the best possible product.</p>
+</section>
+<section id="principle-3-assignments-should-accumulate." class="level3" data-number="1.1.3">
+<h3 data-number="1.1.3" class="anchored" data-anchor-id="principle-3-assignments-should-accumulate."><span class="header-section-number">1.1.3</span> Principle 3: Assignments should accumulate.</h3>
+<p><strong>Learning accumulates. Assignments should too.</strong></p>
+<p>Knowledge is not built through a single lecture or assignment. Instead, each week builds upon the last, with new concepts reinforcing and expanding what students have already learned. The structure of a course is inherently cumulative; student work can reflect that same progression.</p>
+<p>Rather than treating each assignment as an isolated task, <em>The Accidental Author</em> encourages instructors to view coursework as a connected body of work. Each assignment becomes another piece of a larger story, documenting not only what students learned, but how their understanding developed over time.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Portfolios show progression, not perfection.
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Week one should not be as polished or advanced as week ten.</strong> That difference mirrors a student’s growth over the course of the semester.</p>
+</div>
+</div>
+<p>This accumulation is what makes the framework possible. A single assignment can demonstrate a specific skill, but a collection of assignments reveals growth, persistence, and learning across an entire semester.</p>
+<p>Together, these assignments tell a story that no single assignment can tell on its own.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Order Matters.
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Each assignment becomes a chapter in a student’s learning story. Just as the chapters of a book are intentionally ordered, the sequence of assignments should reflect the progression of learning throughout the semester. A thoughtfully designed course naturally becomes a thoughtfully organized portfolio.</p>
+</div>
+</div>
+<p><em>Many</em> assignments.</p>
+<p><em>One</em> story.</p>
+</section>
+<section id="principle-4-students-already-are-authors." class="level3" data-number="1.1.4">
+<h3 data-number="1.1.4" class="anchored" data-anchor-id="principle-4-students-already-are-authors."><span class="header-section-number">1.1.4</span> Principle 4: Students already are authors.</h3>
+<p><strong>Students do not become authors when they publish a portfolio. They become authors the moment they create meaningful work.</strong></p>
+<p>Every assignment asks students to create something that did not previously exist. Whether that work takes the form of a research paper, data analysis, essay, presentation, lesson plan, artwork, computer program, or laboratory report, students are producing original work that reflects <em>their own</em> thinking, creativity, and understanding.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Words Matter.
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Students often describe their work by saying they “wrote,” “completed,” or “did” an assignment. Reframing that language to “authored” can fundamentally change how they view their work and themselves.</p>
+</div>
+</div>
+<p>Too often, however, students see these creations as temporary coursework rather than meaningful contributions. Once graded, the assignment is filed away, deleted, or forgotten. The identity of “student” remains, while the identity of “author” is never recognized.</p>
+<p><em>The Accidental Author</em> challenges that perspective. The framework does not transform students into authors—it helps them recognize that they already are one. The portfolio simply makes that authorship visible by bringing together the work they have already created throughout the semester.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Authorship is earned through creation, not publication.
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Publishing a portfolio does not make someone an author. Creating meaningful work does.</p>
+</div>
+</div>
+<p>Recognizing students as authors changes the purpose of coursework. Assignments are no longer viewed as tasks to complete for a grade, but as contributions to a body of work that represents their knowledge, growth, and accomplishments.</p>
+<p>Students don’t just leave the course with new knowledge.</p>
+<p>They leave with tangible evidence that they <strong>created it</strong>.</p>
+</section>
+<section id="principle-5-portfolios-are-evidence-not-the-objective." class="level3" data-number="1.1.5">
+<h3 data-number="1.1.5" class="anchored" data-anchor-id="principle-5-portfolios-are-evidence-not-the-objective."><span class="header-section-number">1.1.5</span> Principle 5: Portfolios are evidence, not the objective.</h3>
+<p><strong>The purpose of a course is not to create a portfolio. The purpose of a course is to facilitate learning.</strong></p>
+<p><em>The Accidental Author</em> does not change that objective. Students are still working toward the same learning outcomes, developing the same skills, and mastering the same course material. The framework simply ensures that the work produced while achieving those objectives continues to have value beyond the final grade.</p>
+<p>A portfolio is not a replacement for learning—it is evidence that learning has taken place. It represents the knowledge, skills, creativity, and growth students developed throughout the semester, made visible through the work they created.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>The portfolio is a consequence of learning.
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Learning remains the objective.</p>
+<p>The portfolio is the evidence.</p>
+</div>
+</div>
+<p>When viewed this way, the portfolio becomes more than a collection of assignments. It becomes a lasting record of what students accomplished, how they grew, and what they are capable of carrying beyond the classroom.</p>
+</section>
+</section>
+<section id="what-the-accidental-author-is-not" class="level2" data-number="1.2">
+<h2 data-number="1.2" class="anchored" data-anchor-id="what-the-accidental-author-is-not"><span class="header-section-number">1.2</span> What <em>The Accidental Author</em> Is NOT</h2>
+<p>Like any teaching framework, <em>The Accidental Author</em> is often easier to understand by clarifying what it is not.</p>
+<p>It is not:</p>
+<ul>
+<li><strong>Another assignment.</strong>&nbsp;Students work with assignments they have already completed rather than creating entirely new work.</li>
+<li><strong>Dependent on a specific technology.</strong>&nbsp;Whether students use Quarto, Microsoft Word, Google Sites, GitHub Pages, Notion, or another platform, the framework remains the same.</li>
+<li><strong>Limited to graduate students.</strong>&nbsp;The framework can be adapted for learners at many educational levels.</li>
+<li><strong>Restricted to one discipline.</strong>&nbsp;Any course in which students create meaningful work can implement the framework.</li>
+<li><strong>Only about publishing books.</strong>&nbsp;A portfolio may take many forms, including websites, reports, digital portfolios, presentations, or other public-facing collections.</li>
+<li><strong>Additional grading.</strong>&nbsp;The emphasis is on revision and refinement of existing work, not on creating more graded assignments.</li>
+<li><strong>A replacement for existing coursework.</strong>&nbsp;The framework builds upon assignments that already exist within a course rather than replacing them.</li>
+</ul>
+<p>Most importantly, <em>The Accidental Author</em> is not intended to create more work for instructors or students. Instead, it creates more value from the work that is already being done. Rather than adding another layer to a course, the framework helps complete the learning cycle by transforming existing coursework into something students can continue to use long after the semester has ended.</p>
+</section>
+<section id="putting-it-into-practice" class="level2" data-number="1.3">
+<h2 data-number="1.3" class="anchored" data-anchor-id="putting-it-into-practice"><span class="header-section-number">1.3</span> Putting It Into Practice</h2>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Start with One Principle
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>You do not need to implement all five principles at once.</p>
+<p>Choose the principle that feels most natural for your teaching style or course design, and begin there. As you become more comfortable with the framework, the remaining principles will naturally begin to reinforce one another.</p>
+<p>Remember: <em>The Accidental Author</em> is a framework, not a checklist.</p>
+</div>
+</div>
+<section id="reflection" class="level3" data-number="1.3.1">
+<h3 data-number="1.3.1" class="anchored" data-anchor-id="reflection"><span class="header-section-number">1.3.1</span> Reflection</h3>
+<ul>
+<li>Which of the five principles already exists, even in a small way, within your current teaching?</li>
+<li>Which principle would have the greatest positive impact on your students if you intentionally incorporated it into your course?</li>
+<li>Think about a recent assignment you gave. How might it have looked different if it had been designed to outlive the semester?</li>
+<li>Where in your current course does feedback become an endpoint rather than an opportunity for revision?</li>
+<li>What would change if your students viewed themselves as authors rather than simply as students completing assignments?</li>
+</ul>
+</section>
+<section id="framework-checklist" class="level3" data-number="1.3.2">
+<h3 data-number="1.3.2" class="anchored" data-anchor-id="framework-checklist"><span class="header-section-number">1.3.2</span> Framework Checklist</h3>
+<p>Before implementing <em>The Accidental Author</em>, ask yourself:</p>
+<ul class="task-list">
+<li><label><input type="checkbox">Do I view assignments as work that can outlive the semester?</label></li>
+<li><label><input type="checkbox">Do I provide opportunities for students to revise meaningful work?</label></li>
+<li><label><input type="checkbox">Do I help students recognize themselves as authors of meaningful work?</label></li>
+<li><label><input type="checkbox">Do I view the portfolio as evidence of learning rather than the learning objective itself?</label></li>
+<li><label><input type="checkbox">Do my assignments build upon one another to tell a larger story of learning?</label></li>
+</ul>
+</section>
+<section id="key-takeaways" class="level3" data-number="1.3.3">
+<h3 data-number="1.3.3" class="anchored" data-anchor-id="key-takeaways"><span class="header-section-number">1.3.3</span> Key Takeaways</h3>
+<ul>
+<li>Student work can continue creating value long after a course has ended.</li>
+<li>Feedback is most valuable when students have an opportunity to use it.</li>
+<li>Individual assignments become more meaningful when they contribute to a larger story of learning.</li>
+<li>Students are already authors—the framework helps make that authorship visible.</li>
+<li>The portfolio is not the objective; it is the evidence of learning.</li>
+</ul>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../overview.html" class="pagination-link" aria-label="The Accidental Author at a Glance">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">The Accidental Author at a Glance</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/implementation.html" class="pagination-link" aria-label="Implementation">
+        <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Implementation</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

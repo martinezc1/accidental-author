@@ -1,0 +1,20 @@
+project:
+  type: default
+
+title: "The Accidental Author"
+subtitle: "At a Glance"
+author: "Christian Martinez"
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+
+  pdf:
+    documentclass: scrartcl
+    fig-width: 6.5
+    fig-height: 3.5
+    out-width: "100%"
+
+editor: visual

@@ -1,0 +1,187 @@
+# Framework
+
+## What is *The Accidental Author*?
+
+*The Accidental Author* is a teaching framework designed to help student work extend beyond the boundaries of a single course. Rather than viewing assignments as isolated products that end with a grade, the framework treats them as building blocks for a lasting body of work that students can refine, preserve, and share.
+
+::: callout-tip
+### The Framework Makes Three Things Possible:
+
+1.  Others can see what students have learned.
+2.  Others can see how students have learned.
+3.  Students leave with a lasting reference they can build upon beyond the classroom.
+:::
+
+*The Accidental Author* does not ask instructors to create more work. It asks them to create more value from the work students are already doing.
+
+The framework is built upon **five** core principles.
+
+1.  Student work should outlive the semester.
+2.  Revision is more valuable than replacement.
+3.  Assignments should accumulate.
+4.  Students already are authors.
+5.  Portfolios are evidence, not the objective.
+
+### Principle 1: Student work should outlive the semester.
+
+**A grade marks the end of an assignment, not the end of its value.**
+
+In the traditional classroom, student work typically is "one-and-done", meaning that once the assignment has been graded, it is no longer valuable.
+
+::: callout-tip
+#### The value of the assignment has not disappeared once the grade has been assigned!
+
+In fact, that is only the beginning of its value.
+:::
+
+The grade is just a value provided by the one-and-only audience member the assignment currently has: the instructor. However, a class is meant to prepare you for your next class, your next job, or your next opportunity. If the skills are meant to outlive the classroom, why wouldn't the work also live outside of the classroom?
+
+The assignments are already done, which is the hardest part. The transition from inside to outside the classroom is the easy part. With some slight TLC, students can shape their work into something presentable to outside audiences, where they can "show" what they've done instead of just "tell."
+
+### Principle 2: Revision is more valuable than replacement.
+
+**Feedback should mark the beginning of revision, not the end of an assignment.**
+
+When a student does receive a grade, they also presumably receive feedback from the grader, typically what was done well and what can be improved upon. This is invaluable, considering you have a subject matter expert helping guide not only your learning, but your work as well.
+
+It is important to work this feedback into the classroom.
+
+With *The Accidental Author*, students are provided with an opportunity before the semester ends to incorporate that feedback into their work, before it is turned into the portfolio piece.
+
+This may be the most important part of the entire framework.
+
+With a typical "one-and-done" assignment, there is only one touchpoint. By turning assignments into a portfolio, you've now at least *doubled* the number of touchpoints for *each* assignment.
+
+Students are provided with an opportunity to revisit the week one assignment, providing recall to what was originally learned. They are provided with an opportunity to incorporate the feedback from their week four assignment.
+
+And why wouldn't they?
+
+Now that the purpose is to live outside the classroom, students are inclined to provide the best possible product.
+
+### Principle 3: Assignments should accumulate.
+
+**Learning accumulates. Assignments should too.**
+
+Knowledge is not built through a single lecture or assignment. Instead, each week builds upon the last, with new concepts reinforcing and expanding what students have already learned. The structure of a course is inherently cumulative; student work can reflect that same progression.
+
+Rather than treating each assignment as an isolated task, *The Accidental Author* encourages instructors to view coursework as a connected body of work. Each assignment becomes another piece of a larger story, documenting not only what students learned, but how their understanding developed over time.
+
+::: callout-note
+#### Portfolios show progression, not perfection.
+
+**Week one should not be as polished or advanced as week ten.** That difference mirrors a student's growth over the course of the semester.
+:::
+
+This accumulation is what makes the framework possible. A single assignment can demonstrate a specific skill, but a collection of assignments reveals growth, persistence, and learning across an entire semester.
+
+Together, these assignments tell a story that no single assignment can tell on its own.
+
+::: callout-note
+#### Order Matters.
+
+Each assignment becomes a chapter in a student's learning story. Just as the chapters of a book are intentionally ordered, the sequence of assignments should reflect the progression of learning throughout the semester. A thoughtfully designed course naturally becomes a thoughtfully organized portfolio.
+:::
+
+*Many* assignments.
+
+*One* story.
+
+### Principle 4: Students already are authors.
+
+**Students do not become authors when they publish a portfolio. They become authors the moment they create meaningful work.**
+
+Every assignment asks students to create something that did not previously exist. Whether that work takes the form of a research paper, data analysis, essay, presentation, lesson plan, artwork, computer program, or laboratory report, students are producing original work that reflects *their own* thinking, creativity, and understanding.
+
+::: callout-note
+#### Words Matter.
+
+Students often describe their work by saying they "wrote," "completed," or "did" an assignment. Reframing that language to "authored" can fundamentally change how they view their work and themselves.
+:::
+
+Too often, however, students see these creations as temporary coursework rather than meaningful contributions. Once graded, the assignment is filed away, deleted, or forgotten. The identity of "student" remains, while the identity of "author" is never recognized.
+
+*The Accidental Author* challenges that perspective. The framework does not transform students into authors—it helps them recognize that they already are one. The portfolio simply makes that authorship visible by bringing together the work they have already created throughout the semester.
+
+::: callout-note
+#### Authorship is earned through creation, not publication.
+
+Publishing a portfolio does not make someone an author. Creating meaningful work does.
+:::
+
+Recognizing students as authors changes the purpose of coursework. Assignments are no longer viewed as tasks to complete for a grade, but as contributions to a body of work that represents their knowledge, growth, and accomplishments.
+
+Students don't just leave the course with new knowledge.
+
+They leave with tangible evidence that they **created it**.
+
+### Principle 5: Portfolios are evidence, not the objective.
+
+**The purpose of a course is not to create a portfolio. The purpose of a course is to facilitate learning.**
+
+*The Accidental Author* does not change that objective. Students are still working toward the same learning outcomes, developing the same skills, and mastering the same course material. The framework simply ensures that the work produced while achieving those objectives continues to have value beyond the final grade.
+
+A portfolio is not a replacement for learning—it is evidence that learning has taken place. It represents the knowledge, skills, creativity, and growth students developed throughout the semester, made visible through the work they created.
+
+::: callout-note
+#### The portfolio is a consequence of learning.
+
+Learning remains the objective.
+
+The portfolio is the evidence.
+:::
+
+When viewed this way, the portfolio becomes more than a collection of assignments. It becomes a lasting record of what students accomplished, how they grew, and what they are capable of carrying beyond the classroom.
+
+## What *The Accidental Author* Is NOT
+
+Like any teaching framework, *The Accidental Author* is often easier to understand by clarifying what it is not.
+
+It is not:
+
+- **Another assignment.** Students work with assignments they have already completed rather than creating entirely new work.
+- **Dependent on a specific technology.** Whether students use Quarto, Microsoft Word, Google Sites, GitHub Pages, Notion, or another platform, the framework remains the same.
+- **Limited to graduate students.** The framework can be adapted for learners at many educational levels.
+- **Restricted to one discipline.** Any course in which students create meaningful work can implement the framework.
+- **Only about publishing books.** A portfolio may take many forms, including websites, reports, digital portfolios, presentations, or other public-facing collections.
+- **Additional grading.** The emphasis is on revision and refinement of existing work, not on creating more graded assignments.
+- **A replacement for existing coursework.** The framework builds upon assignments that already exist within a course rather than replacing them.
+
+Most importantly, *The Accidental Author* is not intended to create more work for instructors or students. Instead, it creates more value from the work that is already being done. Rather than adding another layer to a course, the framework helps complete the learning cycle by transforming existing coursework into something students can continue to use long after the semester has ended.
+
+## Putting It Into Practice
+
+::: callout-tip
+### Start with One Principle
+
+You do not need to implement all five principles at once.
+
+Choose the principle that feels most natural for your teaching style or course design, and begin there. As you become more comfortable with the framework, the remaining principles will naturally begin to reinforce one another.
+
+Remember: *The Accidental Author* is a framework, not a checklist.
+:::
+
+### Reflection
+
+- Which of the five principles already exists, even in a small way, within your current teaching?
+- Which principle would have the greatest positive impact on your students if you intentionally incorporated it into your course?
+- Think about a recent assignment you gave. How might it have looked different if it had been designed to outlive the semester?
+- Where in your current course does feedback become an endpoint rather than an opportunity for revision?
+- What would change if your students viewed themselves as authors rather than simply as students completing assignments?
+
+### Framework Checklist
+
+Before implementing *The Accidental Author*, ask yourself:
+
+- [ ] Do I view assignments as work that can outlive the semester?
+- [ ] Do I provide opportunities for students to revise meaningful work?
+- [ ] Do I help students recognize themselves as authors of meaningful work?
+- [ ] Do I view the portfolio as evidence of learning rather than the learning objective itself?
+- [ ] Do my assignments build upon one another to tell a larger story of learning?
+
+### Key Takeaways
+
+- Student work can continue creating value long after a course has ended.
+- Feedback is most valuable when students have an opportunity to use it.
+- Individual assignments become more meaningful when they contribute to a larger story of learning.
+- Students are already authors—the framework helps make that authorship visible.
+- The portfolio is not the objective; it is the evidence of learning.

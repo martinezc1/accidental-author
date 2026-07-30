@@ -1,0 +1,33 @@
+# Student Portfolio Showcase
+
+One of the most effective ways to understand *The Accidental Author* framework is to see the finished portfolios themselves.
+
+The following examples were created by students in my graduate-level reproducible research course at Brooklyn College. Each portfolio began as a collection of individual assignments completed throughout the semester before being revised, organized, and assembled into a cohesive portfolio artifact.
+
+These examples illustrate that there is no single "correct" portfolio. Each reflects the student's own interests, writing style, analytical approach, and presentation choices while following the same overall framework.
+
+The portfolios are shared with permission.
+
+The examples below illustrate two different implementations of *The Accidental Author* framework: individual student portfolio books and a collaborative student publication.
+
+## Reproducible Research Using R: Student Work in Practice
+
+This volume represents a collection of student portfolio books developed as part of a graduate course in Reproducible Research using R.
+
+Throughout the semester, students completed a series of assignments using the programming language R. Rather than treating these as “one-and-done” submissions, each assignment was intentionally integrated into a larger body of work. Individual Quarto documents were progressively developed and combined into full Quarto books, allowing students to document their learning and analytical development over time.
+
+Student Portfolio Volume I is available [here](https://martinezc1-reproducible-research-using-r--student-work-in-pract.share.connect.posit.cloud/).
+
+## NYC Open Data Student Gallery
+
+During the Fall 2025 semester, students in the M.S. program in Psychological Research at Brooklyn College completed the inaugural offering of Reproducible Psychological Research. Using the R programming language, students developed weekly R Markdown documents to solve simulated real-world analytical problems using authentic datasets, with an emphasis on transparency, documentation, and reproducibility.
+
+For their final projects, students were tasked with conducting independent, original research using open data related to New York City. Rather than working with pre-cleaned or artificial datasets, students engaged directly with messy, real-world data and were responsible for every step of the analytical workflow—from data acquisition and cleaning to analysis, visualization, and interpretation. A majority of projects utilized data from the [NYC Open Data Portal](https://opendata.cityofnewyork.us/), though students were encouraged to explore any open NYC-based data source that aligned with their research questions.
+
+This work has been presented at [NYC Open Data Week 2026](https://www.youtube.com/watch?v=Vw8PhY7NDGE), where each student presented their research to a public audience. It has also been featured on [PolicyViz](https://policyviz.com/podcast/christian-martinez-shannon-joyce-nyc-open-data/) and [New Books Network](https://newbooksnetwork.com/christian-martinez-nyc-open-data-student-gallery-brooklyn-college-cuny-2026).
+
+The NYC Open Data Student Gallery is available [here](https://martinezc1-nyc-open-data-student-gallery.share.connect.posit.cloud/).
+
+## Why include these examples?
+
+Although these examples were developed in graduate courses using Quarto, the underlying idea is independent of any particular discipline or technology. The goal is not to replicate these portfolios exactly, but to demonstrate how coursework can become a lasting body of work that students continue to own, revisit, and share long after the semester has ended.

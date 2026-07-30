@@ -1,0 +1,41 @@
+{
+  "index.qmd": {
+    "index.html": "a473928b"
+  },
+  "chapters/framework.qmd": {
+    "framework.html": "0cc902e1"
+  },
+  "chapters/cover.qmd": {
+    "cover.html": "fd8ca0c6"
+  },
+  "chapters/implementation.qmd": {
+    "implementation.html": "f21b458b"
+  },
+  "implementation.qmd": {
+    "implementation.html": "d81761fa"
+  },
+  "chapters/integration.qmd": {
+    "integration.html": "465bbd90"
+  },
+  "chapters/tech-suggestions.qmd": {
+    "tech-suggestions.html": "c406eba3"
+  },
+  "chapters/assignment-book.qmd": {
+    "assignment-book.html": "34d96c69"
+  },
+  "chapters/student-portfolios.qmd": {
+    "student-portfolios.html": "2f8c708c"
+  },
+  "chapters/conclusion.qmd": {
+    "conclusion.html": "a1aa238b"
+  },
+  "conclusion.qmd": {
+    "conclusion.html": "6bb61637"
+  },
+  "chapters/beyond-classroom.qmd": {
+    "beyond-classroom.html": "3ebb2fa8"
+  },
+  "overview.qmd": {
+    "overview.html": "3c476fd5"
+  }
+}

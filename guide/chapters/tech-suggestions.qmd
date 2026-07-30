@@ -1,0 +1,26 @@
+# Technology Suggestions
+
+The Accidental Author is technology-agnostic. The framework is designed around pedagogy rather than software. The goal is to help students transform coursework into lasting portfolio artifacts regardless of the platform used.
+
+**Choose the technology that best showcases the student's work—not the technology that is most popular or technically sophisticated.** The goal is for students to create a portfolio they can confidently maintain, update, and share long after the course has ended.
+
+The table below provides examples of technologies that may work well across different disciplines. These are suggestions rather than recommendations, and many other platforms may be equally appropriate.
+
+| Category | Discipline | Example Portfolio Technologies | Common Portfolio Types | Notes |
+|----|----|----|----|----|
+| **Writing-Intensive** | English / Literature | Pressbooks, WordPress, Google Sites, Quarto | Essays, creative writing, literary analysis | Pressbooks is especially well suited for books and anthologies, while Quarto works well for book-length projects. |
+| **Writing-Intensive** | History | Pressbooks, Omeka, Google Sites, Quarto | Historical essays, archives, digital exhibits | Omeka works particularly well for archival collections and primary sources. |
+| **Writing-Intensive** | Journalism | WordPress, Ghost, Medium, Google Sites, Quarto | Articles, investigative reporting, multimedia stories | Emphasizes publishing, discoverability, and multimedia storytelling. |
+| **Research** | Psychology | Quarto, R Markdown, Jupyter Book, Google Sites | Research reports, literature reviews, data analyses | Quarto is ideal when statistical analyses and reproducibility are involved. |
+| **Research** | Biology / Chemistry | Quarto, Jupyter Book, GitHub Pages, LabArchives | Lab reports, research notebooks, reproducible analyses | Computational disciplines benefit from executable documents and reproducible workflows. |
+| **Research** | Social Sciences | Quarto, Pressbooks, Google Sites, OSF, Notion | Research papers, policy briefs, mixed-methods projects | Can combine narrative, figures, data analysis, and supplemental materials. |
+| **Computational** | Computer Science | Quarto, GitHub Pages, Jupyter Book, Hugo | Coding projects, documentation, technical portfolios | GitHub Pages integrates naturally with software projects and version control. |
+| **Computational** | Mathematics | Quarto, Jupyter Book, LaTeX, Overleaf | Proofs, problem sets, computational mathematics | Strong support for mathematical notation and reproducible examples. |
+| **Computational** | Engineering | Quarto, GitHub Pages, Jupyter Book, Overleaf | Design reports, technical documentation, capstone projects | Version control and technical documentation are valuable additions. |
+| **Professional** | Business | Google Sites, Notion, WordPress, Canva Websites, Quarto | Marketing plans, case studies, consulting projects | Focus on professional presentation, accessibility, and communication. |
+| **Professional** | Education | Pressbooks, Google Sites, Canva Websites, Quarto | Lesson plans, teaching philosophies, curriculum portfolios | Easy sharing with schools, employers, and teaching committees. |
+| **Creative** | Art & Design | Adobe Portfolio, Behance, Wix, Squarespace | Visual artwork, design portfolios | Prioritizes high-quality visual presentation. |
+| **Creative** | Music | Bandzoogle, WordPress, Google Sites, SoundCloud | Performances, compositions, recordings | Multimedia support is especially important. |
+| **Creative** | Communication / Media | WordPress, Adobe Portfolio, Google Sites, Canva Websites, Quarto | Campaigns, media projects, presentations | Supports written, visual, audio, and interactive artifacts. |
+| **Flexible** | Interdisciplinary Courses | Quarto, Google Sites, Notion, WordPress, Pressbooks | Mixed media, reflections, projects from multiple disciplines | Flexible platforms allow students to showcase varied types of work. |
+| **Universal** | Any Discipline | PDF, Printed Book, Google Drive, Institutional Repository | Any portfolio where permanence and accessibility are priorities | Sometimes the simplest solution is the best one. The technology should serve the pedagogy—not the other way around. |

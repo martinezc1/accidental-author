@@ -1,0 +1,172 @@
+# Implementation
+
+## Designing an Accidental Author Course
+
+The **five** principles described in the previous chapter define **what** *The Accidental Author* is. This chapter focuses on *how* those principles can be translated into the design of a course.
+
+There is no single "correct" implementation of *The Accidental Author*. Every discipline, institution, instructor, and group of students is different. Instead of prescribing a specific course structure, this framework provides a set of design principles that can be adapted to a wide variety of educational settings.
+
+Whether students ultimately produce a website, printed portfolio, digital book, or another format entirely is secondary. The objective is not to replicate one particular implementation, but to ensure that student work remains meaningful beyond the classroom.
+
+::: callout-tip
+### There is no single "correct" implementation.
+
+The goal is not to copy an existing course.
+
+The goal is to apply the framework in a way that best fits your own teaching.
+:::
+
+The implementation process consists of six stages:
+
+1.  Begin with the end in mind.
+2.  Identify portfolio-worthy assignments.
+3.  Design assignments that accumulate.
+4.  Build revision into the course.
+5.  Assemble the portfolio.
+6.  Publish and preserve.
+
+## Begin With the End in Mind
+
+Before designing assignments, consider what students should leave the course with.
+
+Most instructors naturally begin by identifying learning objectives, selecting readings, and planning assessments. *The Accidental Author* does not replace this process. Instead, it adds one additional question:
+
+> **What evidence of learning should students possess when the course is over?**
+
+Knowledge remains the primary objective.
+
+The portfolio simply becomes the lasting evidence of that learning.
+
+## Identify Portfolio-Worthy Assignments
+
+Not every assignment belongs in a portfolio.
+
+Instead, identify assignments that encourage students to create original work, demonstrate meaningful learning, or showcase a particular skill.
+
+Ask yourself:
+
+- Does this assignment demonstrate meaningful learning?
+- Does it require students to create something original?
+- Would a student be proud to share it?
+- Does it contribute to the student's learning story?
+- *If someone outside the classroom was reading this, would they find it meaningful?*
+
+Assignments selected for the portfolio should collectively tell the story of the course rather than simply represent isolated pieces of work.
+
+## Design Assignments That Build Upon One Another
+
+The strongest portfolios emerge from courses whose assignments naturally accumulate throughout the semester.
+
+Rather than designing weekly assignments as independent activities, consider how each assignment prepares students for the next. Concepts introduced early in the semester can be expanded, refined, and revisited as students develop a deeper understanding.
+
+When assignments intentionally build upon one another, the portfolio becomes more than a collection of completed work.
+
+It becomes the culmination of a student's learning.
+
+```{mermaid}
+flowchart LR
+
+A[Week 1] --> B[Week 2]
+B --> C[Week 3]
+C --> D[Week X]
+D --> E[Portfolio]
+```
+
+## Build Revision Into the Course
+
+Revision is one of the defining characteristics of *The Accidental Author*.
+
+Rather than allowing instructor feedback to represent the conclusion of an assignment, the framework encourages students to revisit earlier work before the semester concludes.
+
+This transforms feedback from an endpoint into an opportunity for improvement.
+
+::: callout-note
+### Feedback should have somewhere to go.
+
+Feedback is most valuable when students are given an opportunity to use it.
+:::
+
+Providing even one opportunity for meaningful revision can dramatically improve both student learning and the quality of the final portfolio.
+
+## Design for an Audience Beyond the Instructor
+
+Traditionally, assignments are written for a single reader: the instructor.
+
+*The Accidental Author* expands that audience.
+
+Students should be encouraged to imagine that their work may someday be read by:
+
+- future employers
+- graduate admissions committees
+- research advisors
+- collaborators
+- family and friends
+- future versions of themselves
+
+> Changing the audience often changes the quality of the work.
+
+When students know their work may exist beyond the classroom, they naturally become more invested in its clarity, organization, and presentation.
+
+## Assemble the Portfolio
+
+Near the conclusion of the course, students revisit the assignments selected for the portfolio. Rather than simply collecting documents into a single folder, they organize, revise, and present their work as a cohesive artifact.
+
+::: callout-tip
+### The order of assignments should tell the story of the student's learning journey throughout the semester.
+
+This typically means the order in which the assignments appear in the portfolio will mirror the order in which they were assigned and completed during the course.
+:::
+
+The portfolio is no longer viewed as a collection of assignments.
+
+It becomes a representation of learning and growth.
+
+## Publish and Preserve
+
+The final step is ensuring that student work remains accessible beyond the course.
+
+Exactly how this occurs is less important than the fact that it occurs.
+
+Some instructors may choose digital portfolios. Others may prefer books, websites, PDFs, institutional repositories, or printed collections.
+
+The framework intentionally remains independent of any particular technology.
+
+What matters is that students leave with work they can continue to reference, share, and build upon long after the semester has ended.
+
+> A portfolio has little value if students cannot easily access and share it after the course has ended.
+
+## Putting It Into Practice
+
+::: callout-tip
+### Start Small.
+
+The Accidental Author does not require every assignment in a course to become part of a portfolio.
+
+Many instructors begin by selecting just three to five meaningful assignments and gradually expand the framework over time.
+:::
+
+### Reflection
+
+- Which assignment in your current course has the greatest potential to become a portfolio piece?
+- At what point in your course could students most benefit from revising previous work?
+- Which assignments naturally build upon one another, and which feel disconnected?
+- Who could realistically benefit from reading your students' work beyond the classroom?
+- If a former student revisited their portfolio five years from now, what would you hope it still communicates about their learning?
+
+## Implementation Checklist
+
+Before implementing *The Accidental Author*, consider the following questions.
+
+- [ ] Have you identified assignments suitable for a portfolio?
+- [ ] Do assignments naturally build upon one another?
+- [ ] Are students given opportunities to revise their work?
+- [ ] Does the portfolio tell a coherent learning story?
+- [ ] Will students leave the course with evidence of what they have learned?
+- [ ] Can the portfolio continue to serve students after the semester ends?
+
+### Key Takeaways
+
+- Design your course with the final portfolio in mind, not as an afterthought.
+- Learning accumulates. Assignments should too.
+- Feedback creates the greatest value when students have an opportunity to revise.
+- Start small, refine your approach, and allow the framework to grow over time.

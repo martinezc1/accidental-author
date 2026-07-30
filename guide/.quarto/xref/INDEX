@@ -1,0 +1,32 @@
+{
+  "index.qmd": {
+    "index.html": "89a6509e"
+  },
+  "chapters/overview.qmd": {
+    "overview.html": "a54e0c2c"
+  },
+  "chapters/framework.qmd": {
+    "framework.html": "b6bf47dd"
+  },
+  "chapters/implementation.qmd": {
+    "implementation.html": "388e802e"
+  },
+  "chapters/integration.qmd": {
+    "integration.html": "bf26bb0f"
+  },
+  "chapters/beyond-classroom.qmd": {
+    "beyond-classroom.html": "50ebe942"
+  },
+  "chapters/conclusion.qmd": {
+    "conclusion.html": "7d13a3b7"
+  },
+  "chapters/tech-suggestions.qmd": {
+    "tech-suggestions.html": "1ff5b3f9"
+  },
+  "chapters/assignment-book.qmd": {
+    "assignment-book.html": "f9df4ce5"
+  },
+  "chapters/student-portfolios.qmd": {
+    "student-portfolios.html": "33c64cb0"
+  }
+}

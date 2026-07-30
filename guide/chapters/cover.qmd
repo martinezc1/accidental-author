@@ -1,0 +1,8 @@
+# The Accidental Author {.unnumbered}
+
+**Christian Martinez**
+
+::: cover-page
+## ![](/images/cover-image.png)
+
+:::
