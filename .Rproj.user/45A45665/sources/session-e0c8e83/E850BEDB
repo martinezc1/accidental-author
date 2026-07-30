@@ -3,9 +3,9 @@
     "path": "~/Documents/Work/accidental-author/guide/index.qmd",
     "project_path": "guide/index.qmd",
     "type": "quarto_markdown",
-    "hash": "3028128339",
+    "hash": "0",
     "contents": "",
-    "dirty": false,
+    "dirty": true,
     "created": 1785440986685.0,
     "source_on_save": false,
     "relative_order": 1,
@@ -16,16 +16,16 @@
         "rmdVisualWrapConfigured": "true",
         "docOutlineVisible": "1",
         "rmdVisualCollapsedChunks": "",
-        "rmdVisualModeLocation": "144:0",
-        "cursorPosition": "9,0",
-        "scrollLine": "4"
+        "rmdVisualModeLocation": "2:0",
+        "cursorPosition": "5,0",
+        "scrollLine": "0"
     },
     "folds": "",
     "lastKnownWriteTime": 1785440991,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1785440991404,
+    "last_content_update": 1785441541198,
     "read_only": false,
     "read_only_alternatives": []
 }
