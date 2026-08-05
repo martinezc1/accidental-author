@@ -3,7 +3,9 @@ project:
 
 title: "The Accidental Author"
 subtitle: "At a Glance"
-author: "Christian Martinez"
+author: "Christian A. Martinez"
+license: "CC BY 4.0"
+cover-image: images/cover-image.png
 
 format:
   html:

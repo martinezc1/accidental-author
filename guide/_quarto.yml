@@ -4,7 +4,8 @@ project:
 book:
   title: "The Accidental Author"
   subtitle: "An Implementation Guide"
-  author: "Christian Martinez"
+  author: "Christian A. Martinez"
+  license: "CC BY 4.0"
   chapters:
     - index.qmd
     - chapters/overview.qmd
