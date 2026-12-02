@@ -1,11 +1,11 @@
 project:
   type: default
 
-title: "The Accidental Author"
-subtitle: "At a Glance"
+title: "The Accidental Author: At a Glance"
+subtitle: "A Teaching Framework for Transforming Classroom Assignments into Lasting Portfolios"
 author: "Christian A. Martinez"
 license: "CC BY 4.0"
-cover-image: images/cover-image.png
+cover-image: images/accidental-author.png
 
 format:
   html:
@@ -19,4 +19,4 @@ format:
     fig-height: 3.5
     out-width: "100%"
 
-editor: visual
+editor: source
