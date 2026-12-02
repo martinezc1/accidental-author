@@ -1,7 +1,7 @@
 # Introduction {.unnumbered}
 
 ::: cover-page
-![](images/cover-image.png)
+![](images/accidental-author.png)
 :::
 
 *What happens to student work after it's graded?*
